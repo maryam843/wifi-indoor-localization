@@ -1,5 +1,5 @@
-# WiFi Indoor Localization (UJIIndoorLoc)
-[![CI](https://github.com/maryam843/wifi-indoor-localization-ujiindoorloc/actions/workflows/ci.yml/badge.svg)](https://github.com/maryam843/wifi-indoor-localization-ujiindoorloc/actions/workflows/ci.yml)
+# WiFi Indoor Localization
+[![CI](https://github.com/maryam843/wifi-indoor-localization/actions/workflows/ci.yml/badge.svg)](https://github.com/maryam843/wifi-indoor-localization/actions/workflows/ci.yml)
 
 Predicts the building, the floor and the position inside a building from one WiFi scan, using group cross-validation and one final test on 1,111 scans recorded about four months after the training data.
 
@@ -67,8 +67,8 @@ Official validation file, 1,111 scans. Bold = model selected by group CV for tha
 Python 3.12 or 3.13 (CI uses 3.12).
 
 ```bash
-git clone https://github.com/maryam843/wifi-indoor-localization-ujiindoorloc.git
-cd wifi-indoor-localization-ujiindoorloc
+git clone https://github.com/maryam843/wifi-indoor-localization.git
+cd wifi-indoor-localization
 python3.12 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt -r requirements-dev.txt jupyter nbconvert
